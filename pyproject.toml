@@ -38,7 +38,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/YOUR_USERNAME/upscaller"
-Documentation = "https://github.com/YOUR_USERNAME/upscaller#readme"
-Repository = "https://github.com/YOUR_USERNAME/upscaller"
-Issues = "https://github.com/YOUR_USERNAME/upscaller/issues"
+Homepage = "https://github.com/RobertConley/upscaller"
+Documentation = "https://github.com/RobertConley/upscaller#readme"
+Repository = "https://github.com/RobertConley/upscaller"
+Issues = "https://github.com/RobertConley/upscaller/issues"
