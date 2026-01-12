@@ -109,5 +109,5 @@ if ($LASTEXITCODE -eq 0) {
     Write-Host "3. Your GitHub credentials are correct" -ForegroundColor Yellow
     Write-Host ""
     Write-Host "You can also push manually with:" -ForegroundColor Cyan
-    Write-Host "  git push -u origin main" -ForegroundColor White
+    Write-Host '  git push -u origin main' -ForegroundColor White
 }
